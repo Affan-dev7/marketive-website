@@ -64,7 +64,8 @@
     const setOpen = (open) => {
       nav.classList.toggle('open', open);
       menu.setAttribute('aria-expanded', String(open));
-      menu.textContent = open ? 'Close' : 'Menu';
+      menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      document.body.classList.toggle('menu-open', open);
     };
     menu.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
     nav.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
