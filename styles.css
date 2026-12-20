@@ -70,7 +70,7 @@ p { margin: 0 0 1em; }
 .head { position: sticky; top: 0; z-index: 50; background: var(--paper); border-bottom: 1px solid var(--line); }
 .head__row { display: flex; align-items: center; justify-content: space-between; height: 68px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.2rem; text-decoration: none; }
-.brand__mark { width: 34px; height: 34px; }
+.brand__mark { width: 40px; height: 40px; border-radius: 50%; }
 .nav { display: flex; align-items: center; gap: 28px; }
 .nav a:not(.btn) { text-decoration: none; font-weight: 500; color: var(--ink-soft); }
 .nav a:not(.btn):hover { color: var(--blue); }
