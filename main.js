@@ -14,7 +14,7 @@
   });
   // Without a WhatsApp number the big button must not promise WhatsApp
   if (!digits) {
-    document.querySelectorAll('.cta [data-cta]').forEach((b) => { b.textContent = cfg.email ? 'Email us' : 'Get a free sample'; });
+    document.querySelectorAll('.cta [data-cta]').forEach((b) => { b.textContent = cfg.email ? 'Email us' : 'Get your first ad free'; });
     const float = document.querySelector('.float');
     if (float && !cfg.email) float.hidden = true;
   }
